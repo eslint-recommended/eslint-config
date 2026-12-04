@@ -6,6 +6,8 @@
 
 Recommended ESLint Flat Config for JavaScript
 
+Use this preset for JavaScript-only projects. For TypeScript or mixed JavaScript/TypeScript projects, use [`@eslint-recommended/eslint-config-typescript`](https://www.npmjs.com/package/@eslint-recommended/eslint-config-typescript).
+
 ## ✨ Concept
 
 - Uses [neostandard](https://github.com/neostandard/neostandard) for consistent JavaScript style.
@@ -16,6 +18,8 @@ Recommended ESLint Flat Config for JavaScript
 
 - Node.js `^22.22.2 || >=24.15.0`
 - ESLint `^10.4.0`
+
+TypeScript is installed transitively by npm for lint plugins such as SonarJS. Your project only needs to declare ESLint and this preset.
 
 ## ⬇️ Installation
 
