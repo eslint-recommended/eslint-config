@@ -4,7 +4,7 @@
 
 # @eslint-recommended/eslint-config
 
-Recommended ESLint Shareable Config for JavaScript
+Recommended ESLint Flat Config for JavaScript
 
 ## ✨ Concept
 
