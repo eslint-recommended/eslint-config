@@ -1,4 +1,4 @@
-[![npm version](https://badge.fury.io/js/%40eslint-recommended%2Feslint-config.svg)](https://badge.fury.io/js/%40eslint-recommended%2Feslint-config)
+[![npm version](https://img.shields.io/npm/v/@eslint-recommended/eslint-config)](https://www.npmjs.com/package/@eslint-recommended/eslint-config)
 [![lint](https://github.com/eslint-recommended/eslint-config/actions/workflows/lint.yml/badge.svg)](https://github.com/eslint-recommended/eslint-config/actions/workflows/lint.yml)
 [![ESLint Recommended](https://img.shields.io/badge/eslint-recommended-%234B32C3)](https://github.com/eslint-recommended)
 
@@ -6,13 +6,11 @@
 
 Recommended ESLint Flat Config for JavaScript
 
-Use this preset for JavaScript-only projects. For TypeScript or mixed JavaScript/TypeScript projects, use [`@eslint-recommended/eslint-config-typescript`](https://www.npmjs.com/package/@eslint-recommended/eslint-config-typescript).
-
 ## ✨ Concept
 
-- Uses [neostandard](https://github.com/neostandard/neostandard) for consistent JavaScript style.
-- Adds recommended plugin rules for code quality and documentation comments.
-- Uses the latest JavaScript syntax supported by ESLint.
+- Use this preset for JavaScript-only projects. For TypeScript or mixed JavaScript/TypeScript projects, use [`@eslint-recommended/eslint-config-typescript`](https://www.npmjs.com/package/@eslint-recommended/eslint-config-typescript).
+- Uses [neostandard](https://github.com/neostandard/neostandard) for consistent JavaScript style and adds recommended plugin rules for code quality and documentation comments.
+- Supports the latest JavaScript syntax available in ESLint.
 
 ## ✅ Requirements
 
@@ -43,23 +41,25 @@ pnpm add -D @eslint-recommended/eslint-config
 
 ## ⚙️ Configuration files
 
-Choose a format for your [ESLint Flat Config](https://eslint.org/docs/latest/use/configure/configuration-files).
+Choose the format of your ESLint configuration file. See the [ESLint configuration file guide](https://eslint.org/docs/latest/use/configure/configuration-files) for the available formats.
 
-### ES modules
+### JavaScript configuration
+
+#### ES modules
 
 Use `eslint.config.mjs` or `eslint.config.js` in a package with `"type": "module"`.
 
-```js
+```javascript
 import { recommended } from '@eslint-recommended/eslint-config'
 
 export default recommended()
 ```
 
-### CommonJS
+#### CommonJS
 
-Use `eslint.config.cjs`.
+Use `eslint.config.cjs` or `eslint.config.js` in a package that uses CommonJS.
 
-```js
+```javascript
 const { recommended } = require('@eslint-recommended/eslint-config')
 
 module.exports = recommended()
@@ -67,21 +67,61 @@ module.exports = recommended()
 
 ## 📖 Usage
 
-The preset covers `.js`, `.mjs`, `.cjs`, and `.jsx` files.
-
 Run ESLint from your project root.
 
 ```sh
 npx eslint .
 ```
 
-## ⚙️ Customization
+By default, the preset lints `.js`, `.mjs`, `.cjs`, and `.jsx` files.
 
-Spread the array returned by `recommended()` into your config and append project-specific rules. Use `globalIgnores()` for generated directories.
+To run ESLint as an npm script, add a `lint` entry to `scripts` in `package.json`.
 
-```js
-import { recommended } from '@eslint-recommended/eslint-config'
+```json
+{
+  "scripts": {
+    "lint": "eslint ."
+  }
+}
+```
+
+Run the script from your project root.
+
+```sh
+npm run lint
+```
+
+## ⚙️ Options and customization
+
+Pass options to `recommended()` to configure which files and syntax to lint.
+
+### `jsx`
+
+Enables linting for `.jsx` files.
+
+| Type | Default |
+| --- | --- |
+| `boolean` | `true` |
+
+See the [JSX configuration example](example/jsx/eslint.config.js).
+
+### `filesJs`
+
+Adds glob patterns for files that should receive JavaScript and JSDoc rules.
+
+| Type | Default |
+| --- | --- |
+| `string[]` | `[]` |
+
+See the [HTML configuration example](example/html/eslint.config.js) for how to lint JavaScript inside `.html` files.
+
+### Override rules and ignore files
+
+Append your own flat config entries to adjust rule severities. Use `globalIgnores()` for generated directories.
+
+```javascript
 import { globalIgnores } from 'eslint/config'
+import { recommended } from '@eslint-recommended/eslint-config'
 
 export default [
   globalIgnores(['dist/']),
@@ -90,10 +130,21 @@ export default [
 ]
 ```
 
-### Options
+### Apply the config to specific files
 
-- `filesJs` (`string[]`, default `[]`). Additional paths for JavaScript and JSDoc rules.
-- `jsx` (`boolean`, default `true`). Include `.jsx` files.
+Use `files` and `extends` to apply the preset to files under `src/`. See the [ESLint guide to combining config arrays](https://eslint.org/docs/latest/use/configure/combine-configs#apply-a-config-array) for details.
+
+```javascript
+import { defineConfig } from 'eslint/config'
+import { recommended } from '@eslint-recommended/eslint-config'
+
+export default defineConfig([
+  {
+    files: ['src/**'],
+    extends: recommended()
+  }
+])
+```
 
 ## 📂 Examples
 
