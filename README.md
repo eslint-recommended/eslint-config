@@ -9,7 +9,7 @@ Recommended ESLint Flat Config for JavaScript
 ## ✨ Concept
 
 - Uses [neostandard](https://github.com/neostandard/neostandard) for consistent JavaScript style.
-- Adds recommended plugin rules for code quality, regular expressions, and documentation comments.
+- Adds recommended plugin rules for code quality and documentation comments.
 - Uses the latest JavaScript syntax supported by ESLint.
 
 ## ✅ Requirements
@@ -115,7 +115,6 @@ npx eslint example/vue/js
 - [neostandard](https://github.com/neostandard/neostandard) — Base rules and code style.
 - [@eslint-community/eslint-plugin-eslint-comments](https://github.com/eslint-community/eslint-plugin-eslint-comments) — ESLint directive comment checks.
 - [eslint-plugin-jsdoc](https://github.com/gajus/eslint-plugin-jsdoc) — JSDoc checks for JavaScript.
-- [eslint-plugin-regexp](https://github.com/ota-meshi/eslint-plugin-regexp) — Regular expression checks.
 - [eslint-plugin-sonarjs](https://github.com/SonarSource/SonarJS) — Checks for potential bugs and code complexity.
 - [eslint-plugin-unicorn](https://github.com/sindresorhus/eslint-plugin-unicorn) — Additional best-practice rules.
 

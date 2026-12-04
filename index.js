@@ -3,7 +3,6 @@
 import comments from '@eslint-community/eslint-plugin-eslint-comments/configs'
 import { defineConfig } from 'eslint/config'
 import jsdoc from 'eslint-plugin-jsdoc'
-import regexp from 'eslint-plugin-regexp'
 import sonarjs from 'eslint-plugin-sonarjs'
 import unicorn from 'eslint-plugin-unicorn'
 import { neostandard } from 'neostandard'
@@ -25,8 +24,7 @@ export function recommended ({ filesJs = [], jsx = true } = {}) {
         ...neostandard({ files: filesJs, noJsx: !jsx }),
         comments.recommended,
         sonarjs.configs.recommended,
-        unicorn.configs.recommended,
-        regexp.configs['flat/recommended']
+        unicorn.configs.recommended
       ],
       // Override neostandard's ES2022 setting to allow the latest syntax ESLint supports.
       languageOptions: { ecmaVersion: 'latest' },
