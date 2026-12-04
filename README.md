@@ -93,11 +93,21 @@ export default [
 
 ## 📂 Examples
 
-See the [example files](example/). Run the repository's lint script to check them.
+- [JavaScript](example/js/)
+- [JSX](example/jsx/)
+- [JavaScript in HTML](example/html/)
+- [JavaScript code blocks in Markdown](example/markdown/js/)
+- [Vue with JavaScript](example/vue/js/)
+
+Install the repository's development dependencies and run an example from the repository root.
 
 ```sh
 npm ci
-npm run lint
+npx eslint example/js
+npx eslint example/jsx
+npx eslint example/html
+npx eslint example/markdown/js
+npx eslint example/vue/js
 ```
 
 ## 🧩 Included configs and plugins

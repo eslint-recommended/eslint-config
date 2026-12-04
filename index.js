@@ -30,6 +30,7 @@ export function recommended ({ filesJs = [], jsx = true } = {}) {
       ],
       // Override neostandard's ES2022 setting to allow the latest syntax ESLint supports.
       languageOptions: { ecmaVersion: 'latest' },
+      // JSDoc alignment adds the same prefixes that Unicorn removes.
       rules: { 'unicorn/no-asterisk-prefix-in-documentation-comments': 'off' }
     },
     {
