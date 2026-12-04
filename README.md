@@ -10,7 +10,7 @@ Recommended ESLint Shareable Config for JavaScript
 
 `@eslint-recommended/eslint-config` is using following configurations and plugins.
 
-- [eslint-config-standard](https://www.npmjs.com/package/eslint-config-standard)
+- [neostandard](https://www.npmjs.com/package/neostandard)
 - [eslint-plugin-unicorn](https://www.npmjs.com/package/eslint-plugin-unicorn)
 - [eslint-plugin-sonarjs](https://www.npmjs.com/package/eslint-plugin-sonarjs)
 - [@eslint-community/eslint-plugin-eslint-comments](https://www.npmjs.com/package/@eslint-community/eslint-plugin-eslint-comments)
@@ -19,8 +19,8 @@ Recommended ESLint Shareable Config for JavaScript
 
 ## Requirements
 
-- Node.js v22 or later
-- ESLint v8
+- Node.js 22.22.2 or later in the 22.x line, or Node.js 24.15.0 or later
+- ESLint 10.4 or later in the 10.x line
 
 ## Installation
 
@@ -44,36 +44,12 @@ pnpm add -D @eslint-recommended/eslint-config
 
 ## Usage
 
-Add `@eslint-recommended` to the `extends` section of your [ESLint configuration file](https://eslint.org/docs/latest/use/configure/configuration-files-deprecated).
+Import the shareable config from your [Flat Config](https://eslint.org/docs/latest/use/configure/configuration-files) file, such as `eslint.config.mjs`.
 
-JavaScript:
+```js
+import config from '@eslint-recommended/eslint-config'
 
-```javascript
-module.exports = {
-  extends: [
-    '@eslint-recommended'
-    // add other rulesets here if needed
-  ]
-}
-```
-
-YAML:
-
-```yaml
-extends:
-  - @eslint-recommended
-  # add other rulesets here if needed
-```
-
-JSON:
-
-```jsonc
-{
-  "extends": [
-    "@eslint-recommended"
-    // add other rulesets here if needed
-  ]
-}
+export default config
 ```
 
 ## Badge

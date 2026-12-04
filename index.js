@@ -1,21 +1,27 @@
 // @ts-check
 
-/** @typedef {import('eslint').ESLint.ConfigData} ConfigData */
+import comments from '@eslint-community/eslint-plugin-eslint-comments/configs'
+import { defineConfig } from 'eslint/config'
+import jsdoc from 'eslint-plugin-jsdoc'
+import regexp from 'eslint-plugin-regexp'
+import sonarjs from 'eslint-plugin-sonarjs'
+import unicorn from 'eslint-plugin-unicorn'
+import { neostandard } from 'neostandard'
 
-/**
- * @type {ConfigData}
- * @see https://eslint.org/docs/latest/use/configure/configuration-files-deprecated
- */
-const config = {
-  extends: [
-    'standard',
-    'plugin:unicorn/recommended',
-    'plugin:sonarjs/recommended',
-    'plugin:@eslint-community/eslint-comments/recommended',
-    'plugin:jsdoc/recommended',
-    'plugin:regexp/recommended'
-  ]
-}
-
-// eslint-disable-next-line unicorn/prefer-module
-module.exports = config
+export default defineConfig([
+  ...neostandard(),
+  comments.recommended,
+  unicorn.configs.recommended,
+  sonarjs.configs.recommended,
+  jsdoc.configs['flat/recommended'],
+  regexp.configs['flat/recommended'],
+  {
+    files: ['**/*.cjs'],
+    languageOptions: { sourceType: 'commonjs' },
+    rules: { 'unicorn/prefer-module': 'off' }
+  },
+  {
+    languageOptions: { ecmaVersion: 'latest' },
+    rules: { 'unicorn/no-asterisk-prefix-in-documentation-comments': 'off' }
+  }
+])
