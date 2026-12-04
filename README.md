@@ -48,7 +48,7 @@ Use `eslint.config.mjs` or `eslint.config.js` in a package with `"type": "module
 ```js
 import { recommended } from '@eslint-recommended/eslint-config'
 
-export default recommended
+export default recommended()
 ```
 
 ### CommonJS
@@ -58,7 +58,7 @@ Use `eslint.config.cjs`.
 ```js
 const { recommended } = require('@eslint-recommended/eslint-config')
 
-module.exports = recommended
+module.exports = recommended()
 ```
 
 ## 📖 Usage
@@ -73,7 +73,7 @@ npx eslint .
 
 ## ⚙️ Customization
 
-Spread `recommended` into your config array and append project-specific rules. Use `globalIgnores()` for generated directories.
+Spread the array returned by `recommended()` into your config and append project-specific rules. Use `globalIgnores()` for generated directories.
 
 ```js
 import { recommended } from '@eslint-recommended/eslint-config'
@@ -81,10 +81,15 @@ import { globalIgnores } from 'eslint/config'
 
 export default [
   globalIgnores(['dist/']),
-  ...recommended,
+  ...recommended(),
   { rules: { 'no-console': 'warn' } }
 ]
 ```
+
+### Options
+
+- `filesJs` (`string[]`, default `[]`). Additional paths for JavaScript and JSDoc rules.
+- `jsx` (`boolean`, default `true`). Include `.jsx` files.
 
 ## 📂 Examples
 

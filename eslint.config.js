@@ -1,1 +1,3 @@
-export { recommended as default } from './index.js'
+import { recommended } from './index.js'
+
+export default recommended()
