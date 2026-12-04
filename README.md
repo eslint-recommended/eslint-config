@@ -47,9 +47,9 @@ pnpm add -D @eslint-recommended/eslint-config
 Import the shareable config from your [Flat Config](https://eslint.org/docs/latest/use/configure/configuration-files) file, such as `eslint.config.mjs`.
 
 ```js
-import config from '@eslint-recommended/eslint-config'
+import { recommended } from '@eslint-recommended/eslint-config'
 
-export default config
+export default recommended
 ```
 
 ## Badge

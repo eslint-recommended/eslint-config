@@ -8,7 +8,7 @@ import sonarjs from 'eslint-plugin-sonarjs'
 import unicorn from 'eslint-plugin-unicorn'
 import { neostandard } from 'neostandard'
 
-export default defineConfig([
+export const recommended = defineConfig([
   ...neostandard(),
   comments.recommended,
   unicorn.configs.recommended,
