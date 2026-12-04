@@ -9,6 +9,7 @@
   "files": [
     "index.js"
   ],
+  "main": "index.js",
   "engines": {
     "node": "^22.22.2 || >=24.15.0"
   },
