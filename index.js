@@ -4,7 +4,6 @@ import comments from '@eslint-community/eslint-plugin-eslint-comments/configs'
 import { defineConfig } from 'eslint/config'
 import jsdoc from 'eslint-plugin-jsdoc'
 import sonarjs from 'eslint-plugin-sonarjs'
-import unicorn from 'eslint-plugin-unicorn'
 import { neostandard } from 'neostandard'
 
 /**
@@ -23,13 +22,10 @@ export function recommended ({ filesJs = [], jsx = true } = {}) {
       extends: [
         ...neostandard({ files: filesJs, noJsx: !jsx }),
         comments.recommended,
-        sonarjs.configs.recommended,
-        unicorn.configs.recommended
+        sonarjs.configs.recommended
       ],
       // Override neostandard's ES2022 setting to allow the latest syntax ESLint supports.
-      languageOptions: { ecmaVersion: 'latest' },
-      // JSDoc alignment adds the same prefixes that Unicorn removes.
-      rules: { 'unicorn/no-asterisk-prefix-in-documentation-comments': 'off' }
+      languageOptions: { ecmaVersion: 'latest' }
     },
     {
       name: '@eslint-recommended/eslint-config/jsdoc',
