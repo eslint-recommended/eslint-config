@@ -13,6 +13,9 @@
   "engines": {
     "node": "^22.22.2 || >=24.15.0"
   },
+  "dependencies": {
+    "@eslint/js": "10.0.1"
+  },
   "peerDependencies": {
     "@eslint-community/eslint-plugin-eslint-comments": "^4.8.1",
     "eslint": "^10.4.0",

@@ -10,6 +10,7 @@ JavaScript向けの推奨 ESLint Flat Config
 
 ## ✨ コンセプト
 
+- ESLint公式の[推奨ルール](https://eslint.org/docs/latest/use/configure/configuration-files#use-predefined-configurations)でJavaScriptのよくあるミスを検出します。
 - [neostandard](https://github.com/neostandard/neostandard) でJavaScriptのコードスタイルを統一します。
 - 各プラグインの推奨設定を使って、コード品質とドキュメントコメントを検査します。
 - 共有プリセットには、ライブラリやフレームワークを問わず使える汎用プラグインだけを含めます。
@@ -170,6 +171,7 @@ npx eslint example/vue/js
 
 ## 🧩 使用している設定とプラグイン
 
+- [@eslint/js](https://github.com/eslint/eslint/tree/main/packages/js) — ESLint公式のJavaScript向け推奨ルール
 - [neostandard](https://github.com/neostandard/neostandard) — 基本ルールとコードスタイル
 - [@eslint-community/eslint-plugin-eslint-comments](https://github.com/eslint-community/eslint-plugin-eslint-comments) — ESLintの設定ディレクティブを含むコメントの検査
 - [eslint-plugin-jsdoc](https://github.com/gajus/eslint-plugin-jsdoc) — JavaScriptのJSDoc検査
