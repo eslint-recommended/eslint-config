@@ -150,15 +150,17 @@ export default defineConfig([
 
 ### neostandardと併用する
 
-Standard系の書式とルールを使うには、`npm i -D neostandard` でインストールし、この共有設定より先に適用します。この順序で、共有設定のJavaScript構文バージョンとCommonJSの設定を維持できます。
+Standard系の書式とルールを使うには、`npm i -D neostandard` でインストールし、`recommended()` の後に適用します。重複する設定では `neostandard` が優先されます。
+
+neostandard 0.14.1では構文バージョンがES2022になります。新しい構文や CommonJS の `.cjs` を使う場合は、必要な `languageOptions` を最後に指定してください。
 
 ```javascript
 import { recommended } from '@eslint-recommended/eslint-config'
 import { neostandard } from 'neostandard'
 
 export default [
-  ...neostandard(),
-  ...recommended()
+  ...recommended(),
+  ...neostandard()
 ]
 ```
 
