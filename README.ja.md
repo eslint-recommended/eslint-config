@@ -10,8 +10,12 @@ JavaScript向けの推奨 ESLint Flat Config
 
 ## ✨ コンセプト
 
-- [neostandard](https://github.com/neostandard/neostandard) でJavaScriptのコードスタイルを統一し、コード品質とドキュメントコメントを検査するプラグインの推奨ルールを追加します。
+- [neostandard](https://github.com/neostandard/neostandard) でJavaScriptのコードスタイルを統一します。
+- 各プラグインの推奨設定を使って、コード品質とドキュメントコメントを検査します。
+- 共有プリセットには、ライブラリやフレームワークを問わず使える汎用プラグインだけを含めます。
 - ESLintが対応する最新のJavaScript構文を使えます。
+
+詳しくは[ESLint Recommendedのポリシー](https://github.com/eslint-recommended/.github/blob/main/profile/README.md#policies)を参照してください。
 
 ## ✅ 動作要件
 
