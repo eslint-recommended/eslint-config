@@ -104,7 +104,7 @@ JavaScriptとJSDocのルールを適用するファイルのグロブパター�
 | --- | --- |
 | `string[]` | `[]` |
 
-`.html` ファイル内のJavaScriptをlintする方法は、[HTMLの設定例](example/html/eslint.config.js)を参照してください。
+設定例は、[HTML](example/html/eslint.config.js)と[Vue（JavaScript）](example/vue/js/eslint.config.js)を参照してください。
 
 ### ルールの上書きとファイルの除外
 

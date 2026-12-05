@@ -104,7 +104,7 @@ Adds glob patterns for files that should receive JavaScript and JSDoc rules.
 | --- | --- |
 | `string[]` | `[]` |
 
-See the [HTML configuration example](example/html/eslint.config.js) for how to lint JavaScript inside `.html` files.
+See the configuration examples for [HTML](example/html/eslint.config.js) and [Vue with JavaScript](example/vue/js/eslint.config.js).
 
 ### Override rules and ignore files
 
