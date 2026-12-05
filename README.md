@@ -74,8 +74,6 @@ Run ESLint from your project root.
 npx eslint .
 ```
 
-With Yarn Plug'n'Play, run `yarn eslint . --ignore-pattern '.pnp.*'` to skip Yarn's generated loader files.
-
 By default, the preset lints `.js`, `.mjs`, `.cjs`, and `.jsx` files.
 
 Set ESLint's [`languageOptions.globals`](https://eslint.org/docs/latest/use/configure/language-options#predefined-global-variables) if your code uses runtime globals such as `console` or `process`.

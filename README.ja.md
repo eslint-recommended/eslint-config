@@ -74,8 +74,6 @@ module.exports = recommended()
 npx eslint .
 ```
 
-Yarn Plug'n'Playを使う場合は、`yarn eslint . --ignore-pattern '.pnp.*'` で生成されたローダーファイルを除外します。
-
 既定で `.js`、`.mjs`、`.cjs`、`.jsx` がlintの対象になります。
 
 `console` や `process` など実行環境固有のグローバル変数を使う場合は、ESLintの [`languageOptions.globals`](https://eslint.org/docs/latest/use/configure/language-options#predefined-global-variables) で指定してください。
