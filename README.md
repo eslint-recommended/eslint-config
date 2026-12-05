@@ -8,7 +8,6 @@ Recommended ESLint Flat Config for JavaScript
 
 ## ✨ Concept
 
-- Use this preset for JavaScript-only projects. For TypeScript or mixed JavaScript/TypeScript projects, use [`@eslint-recommended/eslint-config-typescript`](https://www.npmjs.com/package/@eslint-recommended/eslint-config-typescript).
 - Uses [neostandard](https://github.com/neostandard/neostandard) for consistent JavaScript style and adds recommended plugin rules for code quality and documentation comments.
 - Supports the latest JavaScript syntax available in ESLint.
 
