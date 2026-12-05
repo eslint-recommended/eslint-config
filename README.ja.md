@@ -159,19 +159,26 @@ export default [
 ]
 ```
 
-neostandard 0.14.1の既定はES2022です。新しい構文を使う場合や `.cjs` をCommonJSとして扱う場合は、必要な項目を設定配列の末尾に追加します。
+##### 新しい構文を使う
+
+neostandard 0.14.1は構文バージョンをES2022に設定します。より新しい構文を使う場合は、次の設定を配列の末尾に追加します。
 
 ```javascript
-[
-  {
-    files: ['**/*.{js,mjs,cjs,jsx}'],
-    languageOptions: { ecmaVersion: 'latest' }
-  },
-  {
-    files: ['**/*.cjs'],
-    languageOptions: { sourceType: 'commonjs' }
-  }
-]
+{
+  files: ['**/*.{js,mjs,cjs,jsx}'],
+  languageOptions: { ecmaVersion: 'latest' }
+}
+```
+
+##### CommonJSファイルを扱う
+
+neostandardは対象ファイルをESモジュールとして扱います。`.cjs` をCommonJSとして解析するには、次の設定を配列の末尾に追加します。
+
+```javascript
+{
+  files: ['**/*.cjs'],
+  languageOptions: { sourceType: 'commonjs' }
+}
 ```
 
 ## 📂 サンプル
