@@ -139,7 +139,7 @@ export default defineConfig([
 
 ### Configure environment globals
 
-Install `globals` with `npm i -D globals` and set `languageOptions.globals` for your runtime. See the [Node.js example](example/js/eslint.config.js) and the [browser example](example/html/eslint.config.js).
+If your code uses runtime globals such as `process` or `window`, configure `languageOptions.globals` for the relevant files. See [ESLint's guide to predefined globals](https://eslint.org/docs/latest/use/configure/language-options#predefined-global-variables).
 
 ### Combine with other configs
 

@@ -2,5 +2,5 @@
 
 ```js
 const name = 'Alice'
-console.log(`Hello, ${name}!`)
+export const greeting = `Hello, ${name}!`
 ```

@@ -1,2 +1,1 @@
-const greeting = <p>Hello</p>
-console.log(greeting)
+export const greeting = <p>Hello</p>

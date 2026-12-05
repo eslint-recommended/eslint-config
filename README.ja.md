@@ -139,7 +139,7 @@ export default defineConfig([
 
 ### 実行環境のグローバル変数を設定する
 
-`npm i -D globals` で `globals` をインストールし、実行環境に合わせて `languageOptions.globals` を設定します。[Node.jsの例](example/js/eslint.config.js)と[ブラウザーの例](example/html/eslint.config.js)を参照してください。
+`process` や `window` など実行環境固有のグローバル変数を使う場合は、対象ファイルに `languageOptions.globals` を設定します。[ESLintの定義済みグローバル変数のガイド](https://eslint.org/docs/latest/use/configure/language-options#predefined-global-variables)を参照してください。
 
 ### 他の設定と併用する
 
