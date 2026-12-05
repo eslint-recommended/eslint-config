@@ -16,19 +16,17 @@
     "node": "^22.22.2 || >=24.15.0"
   },
   "dependencies": {
-    "@eslint/js": "10.0.1"
-  },
-  "peerDependencies": {
     "@eslint-community/eslint-plugin-eslint-comments": "^4.8.1",
-    "eslint": "^10.4.0",
+    "@eslint/js": "10.0.1",
     "eslint-plugin-jsdoc": "^65.0.0"
   },
+  "peerDependencies": {
+    "eslint": "^10.4.0"
+  },
   "devDependencies": {
-    "@eslint-community/eslint-plugin-eslint-comments": "4.8.1",
     "@eslint/markdown": "9.0.0",
     "eslint": "10.15.0",
     "eslint-plugin-html": "8.2.1",
-    "eslint-plugin-jsdoc": "65.5.7",
     "eslint-plugin-vue": "10.12.1",
     "neostandard": "0.14.1",
     "vue-eslint-parser": "10.4.2"

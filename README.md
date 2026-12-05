@@ -25,19 +25,19 @@ Recommended ESLint Flat Config for JavaScript
 **[npm](https://docs.npmjs.com/)**
 
 ```sh
-npm i -D @eslint-recommended/eslint-config
+npm i -D eslint@^10.4.0 @eslint-recommended/eslint-config
 ```
 
 **[Yarn](https://yarnpkg.com/)**
 
 ```sh
-yarn add -D @eslint-recommended/eslint-config
+yarn add -D eslint@^10.4.0 @eslint-recommended/eslint-config
 ```
 
 **[pnpm](https://pnpm.io/)**
 
 ```sh
-pnpm add -D @eslint-recommended/eslint-config
+pnpm add -D eslint@^10.4.0 @eslint-recommended/eslint-config
 ```
 
 ## ⚙️ Configuration files
@@ -73,6 +73,8 @@ Run ESLint from your project root.
 ```sh
 npx eslint .
 ```
+
+With Yarn Plug'n'Play, run `yarn eslint . --ignore-pattern '.pnp.*'` to skip Yarn's generated loader files.
 
 By default, the preset lints `.js`, `.mjs`, `.cjs`, and `.jsx` files.
 

@@ -25,19 +25,19 @@ JavaScript向けの推奨 ESLint Flat Config
 **[npm](https://docs.npmjs.com/)**
 
 ```sh
-npm i -D @eslint-recommended/eslint-config
+npm i -D eslint@^10.4.0 @eslint-recommended/eslint-config
 ```
 
 **[Yarn](https://yarnpkg.com/)**
 
 ```sh
-yarn add -D @eslint-recommended/eslint-config
+yarn add -D eslint@^10.4.0 @eslint-recommended/eslint-config
 ```
 
 **[pnpm](https://pnpm.io/)**
 
 ```sh
-pnpm add -D @eslint-recommended/eslint-config
+pnpm add -D eslint@^10.4.0 @eslint-recommended/eslint-config
 ```
 
 ## ⚙️ 設定ファイル
@@ -73,6 +73,8 @@ module.exports = recommended()
 ```sh
 npx eslint .
 ```
+
+Yarn Plug'n'Playを使う場合は、`yarn eslint . --ignore-pattern '.pnp.*'` で生成されたローダーファイルを除外します。
 
 既定で `.js`、`.mjs`、`.cjs`、`.jsx` がlintの対象になります。
 
