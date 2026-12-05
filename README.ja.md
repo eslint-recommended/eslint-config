@@ -17,24 +17,24 @@ JavaScript向けの推奨 ESLint Flat Config
 
 ## ✅ 動作要件
 
-- Node.js `^22.22.2 || >=24.15.0`
-- ESLint `^10.4.0`
+- [Node.js](https://nodejs.org/en) `^22.22.2 || >=24.15.0`
+- [ESLint](https://eslint.org/) `^10.4.0`
 
 ## ⬇️ インストール
 
-**npm**
+**[npm](https://docs.npmjs.com/)**
 
 ```sh
 npm i -D @eslint-recommended/eslint-config
 ```
 
-**Yarn**
+**[Yarn](https://yarnpkg.com/)**
 
 ```sh
 yarn add -D @eslint-recommended/eslint-config
 ```
 
-**pnpm**
+**[pnpm](https://pnpm.io/)**
 
 ```sh
 pnpm add -D @eslint-recommended/eslint-config
@@ -152,7 +152,7 @@ export default defineConfig([
 
 #### neostandard
 
-neostandardを使うには、`npm i -D neostandard` でインストールし、`recommended()` の後に適用します。
+[neostandard](https://github.com/neostandard/neostandard)を使うには、`npm i -D neostandard` でインストールし、`recommended()` の後に適用します。
 
 ```javascript
 import { recommended } from '@eslint-recommended/eslint-config'

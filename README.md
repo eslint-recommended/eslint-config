@@ -17,24 +17,24 @@ Recommended ESLint Flat Config for JavaScript
 
 ## ✅ Requirements
 
-- Node.js `^22.22.2 || >=24.15.0`
-- ESLint `^10.4.0`
+- [Node.js](https://nodejs.org/en) `^22.22.2 || >=24.15.0`
+- [ESLint](https://eslint.org/) `^10.4.0`
 
 ## ⬇️ Installation
 
-**npm**
+**[npm](https://docs.npmjs.com/)**
 
 ```sh
 npm i -D @eslint-recommended/eslint-config
 ```
 
-**Yarn**
+**[Yarn](https://yarnpkg.com/)**
 
 ```sh
 yarn add -D @eslint-recommended/eslint-config
 ```
 
-**pnpm**
+**[pnpm](https://pnpm.io/)**
 
 ```sh
 pnpm add -D @eslint-recommended/eslint-config
@@ -152,7 +152,7 @@ Add other shared configs to the same Flat Config array as `recommended()`. Later
 
 #### neostandard
 
-To use neostandard, run `npm i -D neostandard` and apply it after `recommended()`.
+To use [neostandard](https://github.com/neostandard/neostandard), run `npm i -D neostandard` and apply it after `recommended()`.
 
 ```javascript
 import { recommended } from '@eslint-recommended/eslint-config'
