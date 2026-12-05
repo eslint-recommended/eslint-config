@@ -15,8 +15,6 @@ JavaScript向けの推奨 ESLint Flat Config
 - 共有プリセットには、ライブラリやフレームワークを問わず使える汎用プラグインだけを含めます。
 - ESLintが対応する最新のJavaScript構文を使えます。
 
-詳しくは[ESLint Recommendedのポリシー](https://github.com/eslint-recommended/.github/blob/main/profile/README.md#policies)を参照してください。
-
 ## ✅ 動作要件
 
 - Node.js `^22.22.2 || >=24.15.0`

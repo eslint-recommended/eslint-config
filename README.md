@@ -15,8 +15,6 @@ Recommended ESLint Flat Config for JavaScript
 - Includes only general-purpose plugins in the shared preset.
 - Supports the latest JavaScript syntax available in ESLint.
 
-See the [ESLint Recommended policies](https://github.com/eslint-recommended/.github/blob/main/profile/README.md#policies).
-
 ## ✅ Requirements
 
 - Node.js `^22.22.2 || >=24.15.0`
