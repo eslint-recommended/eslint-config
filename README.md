@@ -128,7 +128,7 @@ export default [
 
 ### Apply the config to specific files
 
-Use `files` and `extends` to apply the preset to files under `src/`. See the [ESLint guide to combining config arrays](https://eslint.org/docs/latest/use/configure/combine-configs#apply-a-config-array) for details.
+Use `files` with `extends` to restrict the preset to files that match your glob patterns. The example below applies it under `src/`. See the [ESLint guide to combining config arrays](https://eslint.org/docs/latest/use/configure/combine-configs#apply-a-config-array) for details.
 
 ```javascript
 import { defineConfig } from 'eslint/config'

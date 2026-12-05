@@ -128,7 +128,7 @@ export default [
 
 ### 設定を特定のファイルに適用する
 
-`files` と `extends` を使うと、プリセットを `src/` 配下のファイルに適用できます。詳しくは[ESLintの設定配列を組み合わせるガイド](https://eslint.org/docs/latest/use/configure/combine-configs#apply-a-config-array)を参照してください。
+`files` と `extends` を使うと、プリセットの適用範囲をグロブパターンで絞れます。以下の例では、`src/` 配下の対象ファイルに適用します。詳しくは[ESLintの設定配列を組み合わせるガイド](https://eslint.org/docs/latest/use/configure/combine-configs#apply-a-config-array)を参照してください。
 
 ```javascript
 import { defineConfig } from 'eslint/config'
