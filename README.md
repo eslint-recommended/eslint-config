@@ -164,27 +164,10 @@ export default [
 ]
 ```
 
-##### Use newer syntax
+Append these settings as needed.
 
-neostandard 0.14.1 sets the syntax version to ES2022. To use newer syntax, append this entry to the config array.
-
-```javascript
-{
-  files: ['**/*.{js,mjs,cjs,jsx}'],
-  languageOptions: { ecmaVersion: 'latest' }
-}
-```
-
-##### Lint CommonJS files
-
-neostandard treats files in its scope as ES modules. To parse `.cjs` files as CommonJS, append this entry to the config array.
-
-```javascript
-{
-  files: ['**/*.cjs'],
-  languageOptions: { sourceType: 'commonjs' }
-}
-```
+- For syntax newer than ES2022, set `languageOptions.ecmaVersion` to `'latest'` for the relevant files.
+- For CommonJS, set `languageOptions.sourceType` to `'commonjs'` for `.cjs` files.
 
 ## 📂 Examples
 
