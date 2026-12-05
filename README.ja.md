@@ -21,8 +21,6 @@ JavaScript向けの推奨 ESLint Flat Config
 - Node.js `^22.22.2 || >=24.15.0`
 - ESLint `^10.4.0`
 
-npmはSonarJSなどのlintプラグインが使うTypeScriptを間接的にインストールします。プロジェクトの直接依存に指定するのは、ESLintとこのプリセットだけで十分です。
-
 ## ⬇️ インストール
 
 **npm**
@@ -187,6 +185,24 @@ export default defineConfig([
 ])
 ```
 
+#### SonarJS
+
+`npm i -D eslint-plugin-sonarjs` でインストールし、バグの可能性やコードの複雑さを検査したいファイルにSonarJSの推奨設定を追加します。
+
+```javascript
+import { recommended } from '@eslint-recommended/eslint-config'
+import { defineConfig } from 'eslint/config'
+import sonarjs from 'eslint-plugin-sonarjs'
+
+export default defineConfig([
+  ...recommended(),
+  {
+    files: ['**/*.{js,mjs,cjs,jsx}'],
+    extends: [sonarjs.configs.recommended]
+  }
+])
+```
+
 ## 📂 サンプル
 
 - [JavaScript](example/js/)
@@ -211,7 +227,6 @@ npx eslint example/vue/js
 - [@eslint/js](https://github.com/eslint/eslint/tree/main/packages/js) — ESLint公式のJavaScript向け推奨ルール
 - [@eslint-community/eslint-plugin-eslint-comments](https://github.com/eslint-community/eslint-plugin-eslint-comments) — ESLintの設定ディレクティブを含むコメントの検査
 - [eslint-plugin-jsdoc](https://github.com/gajus/eslint-plugin-jsdoc) — JavaScriptのJSDoc検査
-- [eslint-plugin-sonarjs](https://github.com/SonarSource/SonarJS) — 潜在的なバグとコードの複雑さの検査
 
 ## 🧑‍💻 開発
 

@@ -21,8 +21,6 @@ Recommended ESLint Flat Config for JavaScript
 - Node.js `^22.22.2 || >=24.15.0`
 - ESLint `^10.4.0`
 
-TypeScript is installed transitively by npm for lint plugins such as SonarJS. Your project only needs to declare ESLint and this preset.
-
 ## ⬇️ Installation
 
 **npm**
@@ -187,6 +185,24 @@ export default defineConfig([
 ])
 ```
 
+#### SonarJS
+
+Run `npm i -D eslint-plugin-sonarjs` and apply its recommended config to files where you want additional checks for potential bugs and code complexity.
+
+```javascript
+import { recommended } from '@eslint-recommended/eslint-config'
+import { defineConfig } from 'eslint/config'
+import sonarjs from 'eslint-plugin-sonarjs'
+
+export default defineConfig([
+  ...recommended(),
+  {
+    files: ['**/*.{js,mjs,cjs,jsx}'],
+    extends: [sonarjs.configs.recommended]
+  }
+])
+```
+
 ## 📂 Examples
 
 - [JavaScript](example/js/)
@@ -211,7 +227,6 @@ npx eslint example/vue/js
 - [@eslint/js](https://github.com/eslint/eslint/tree/main/packages/js) — ESLint's recommended rules for JavaScript.
 - [@eslint-community/eslint-plugin-eslint-comments](https://github.com/eslint-community/eslint-plugin-eslint-comments) — ESLint directive comment checks.
 - [eslint-plugin-jsdoc](https://github.com/gajus/eslint-plugin-jsdoc) — JSDoc checks for JavaScript.
-- [eslint-plugin-sonarjs](https://github.com/SonarSource/SonarJS) — Checks for potential bugs and code complexity.
 
 ## 🧑‍💻 Development
 

@@ -4,7 +4,6 @@ import comments from '@eslint-community/eslint-plugin-eslint-comments/configs'
 import js from '@eslint/js'
 import { defineConfig } from 'eslint/config'
 import jsdoc from 'eslint-plugin-jsdoc'
-import sonarjs from 'eslint-plugin-sonarjs'
 import globals from 'globals'
 
 /**
@@ -22,8 +21,7 @@ export function recommended ({ filesJs = [], jsx = true } = {}) {
       files: jsFiles,
       extends: [
         js.configs.recommended,
-        comments.recommended,
-        sonarjs.configs.recommended
+        comments.recommended
       ],
       languageOptions: {
         ecmaVersion: 'latest',
