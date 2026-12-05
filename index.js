@@ -6,8 +6,7 @@ import { defineConfig } from 'eslint/config'
 import jsdoc from 'eslint-plugin-jsdoc'
 
 /**
- * @param {object} [options] - Options for file matching.
- * @param {string[]} [options.filesJs] - Additional JavaScript file patterns.
+ * @param {import('./index.d.ts').Options} [options] - Options for file matching.
  * @returns {import('eslint').Linter.Config[]} A flat config array.
  */
 export function recommended ({ filesJs = [] } = {}) {

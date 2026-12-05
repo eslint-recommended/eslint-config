@@ -7,9 +7,11 @@
     "prepublishOnly": "npm run lint"
   },
   "files": [
-    "index.js"
+    "index.js",
+    "index.d.ts"
   ],
   "main": "index.js",
+  "types": "index.d.ts",
   "engines": {
     "node": "^22.22.2 || >=24.15.0"
   },
