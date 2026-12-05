@@ -147,6 +147,10 @@ export default defineConfig([
 ])
 ```
 
+### 実行環境のグローバル変数を設定する
+
+`npm i -D globals` で `globals` をインストールし、実行環境に合わせて `languageOptions.globals` を設定します。[Node.jsの例](example/js/eslint.config.js)と[ブラウザーの例](example/html/eslint.config.js)を参照してください。
+
 ### 他の設定と併用する
 
 他の共有設定は、`recommended()` が返す設定と同じ Flat Config の配列に追加できます。設定が競合する場合は、後に置いた方が優先されます。

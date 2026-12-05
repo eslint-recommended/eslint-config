@@ -147,6 +147,10 @@ export default defineConfig([
 ])
 ```
 
+### Configure environment globals
+
+Install `globals` with `npm i -D globals` and set `languageOptions.globals` for your runtime. See the [Node.js example](example/js/eslint.config.js) and the [browser example](example/html/eslint.config.js).
+
 ### Combine with other configs
 
 Add other shared configs to the same Flat Config array as `recommended()`. Later entries take precedence when settings conflict.

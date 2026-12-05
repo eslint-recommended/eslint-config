@@ -4,7 +4,6 @@ import comments from '@eslint-community/eslint-plugin-eslint-comments/configs'
 import js from '@eslint/js'
 import { defineConfig } from 'eslint/config'
 import jsdoc from 'eslint-plugin-jsdoc'
-import globals from 'globals'
 
 /**
  * @param {object} [options] - Options for file matching and JSX support.
@@ -22,11 +21,7 @@ export function recommended ({ filesJs = [], jsx = true } = {}) {
       extends: [
         js.configs.recommended,
         comments.recommended
-      ],
-      languageOptions: {
-        ecmaVersion: 'latest',
-        globals: { ...globals.node, document: 'readonly', navigator: 'readonly', window: 'readonly' }
-      }
+      ]
     },
     {
       name: '@eslint-recommended/eslint-config/jsdoc',
@@ -37,11 +32,6 @@ export function recommended ({ filesJs = [], jsx = true } = {}) {
       name: '@eslint-recommended/eslint-config/jsx',
       files: ['**/*.jsx'],
       languageOptions: { parserOptions: { ecmaFeatures: { jsx: true } } }
-    }] : []),
-    {
-      name: '@eslint-recommended/eslint-config/commonjs',
-      files: ['**/*.cjs'],
-      languageOptions: { sourceType: 'commonjs' }
-    }
+    }] : [])
   ])
 }
