@@ -94,7 +94,7 @@ npm run lint
 
 ## ⚙️ Options and customization
 
-`recommended()` includes `.jsx` files by default. Use the options below to add file patterns.
+By default, `recommended()` lints `.js`, `.mjs`, `.cjs`, and `.jsx` files. Use the options below to add file patterns.
 
 ### `filesJs`
 
