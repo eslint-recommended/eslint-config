@@ -149,15 +149,20 @@ Add other shared configs to the same Flat Config array as `recommended()`. Later
 
 Run `npm i -D neostandard` to add Standard-style rules, then apply neostandard after `recommended()`.
 
-neostandard 0.14.1 sets the syntax version to ES2022. The final entries in this example enable the latest syntax supported by ESLint and treat `.cjs` files as CommonJS.
-
 ```javascript
 import { recommended } from '@eslint-recommended/eslint-config'
 import { neostandard } from 'neostandard'
 
 export default [
   ...recommended(),
-  ...neostandard(),
+  ...neostandard()
+]
+```
+
+neostandard 0.14.1 defaults to ES2022. For newer syntax or CommonJS `.cjs` files, append the entries you need to the config array above.
+
+```javascript
+[
   {
     files: ['**/*.{js,mjs,cjs,jsx}'],
     languageOptions: { ecmaVersion: 'latest' }

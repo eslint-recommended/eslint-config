@@ -149,15 +149,20 @@ export default defineConfig([
 
 Standard系の書式とルールを使うには、`npm i -D neostandard` でインストールし、`recommended()` の後に適用します。
 
-neostandard 0.14.1は構文バージョンをES2022に設定します。以下の例では、ESLintが対応する最新の構文を使えるようにし、`.cjs` はCommonJSとして扱うために、`languageOptions` を最後に指定しています。
-
 ```javascript
 import { recommended } from '@eslint-recommended/eslint-config'
 import { neostandard } from 'neostandard'
 
 export default [
   ...recommended(),
-  ...neostandard(),
+  ...neostandard()
+]
+```
+
+neostandard 0.14.1の既定はES2022です。新しい構文を使う場合や `.cjs` をCommonJSとして扱う場合は、必要な項目を設定配列の末尾に追加します。
+
+```javascript
+[
   {
     files: ['**/*.{js,mjs,cjs,jsx}'],
     languageOptions: { ecmaVersion: 'latest' }
