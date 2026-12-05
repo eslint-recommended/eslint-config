@@ -108,7 +108,7 @@ See the configuration examples for [HTML](example/html/eslint.config.js) and [Vu
 
 ### Override rules and ignore files
 
-Append your own flat config entries to adjust rule severities. Use `globalIgnores()` for generated directories.
+Add a config entry after `recommended()` to enable additional rules, disable existing rules, or change their severity or options. Use `globalIgnores()` for generated directories.
 
 ```javascript
 import { globalIgnores } from 'eslint/config'
@@ -117,7 +117,12 @@ import { recommended } from '@eslint-recommended/eslint-config'
 export default [
   globalIgnores(['dist/']),
   ...recommended(),
-  { rules: { 'no-console': 'warn' } }
+  {
+    rules: {
+      'no-console': 'warn',
+      'no-empty': ['error', { allowEmptyCatch: true }]
+    }
+  }
 ]
 ```
 
