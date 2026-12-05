@@ -147,9 +147,13 @@ export default defineConfig([
 ])
 ```
 
-### Combine with neostandard
+### Combine with other configs
 
-Run `npm i -D neostandard` to add Standard-style rules, then apply neostandard after `recommended()`. Where the settings overlap, neostandard takes precedence.
+Add other shared configs to the same Flat Config array as `recommended()`. Later entries take precedence when settings conflict.
+
+#### neostandard
+
+Run `npm i -D neostandard` to add Standard-style rules, then apply neostandard after `recommended()`.
 
 neostandard 0.14.1 sets the syntax version to ES2022. If your project uses newer syntax or CommonJS `.cjs` files, set the corresponding `languageOptions` in a final config entry.
 

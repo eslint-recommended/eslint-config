@@ -147,9 +147,13 @@ export default defineConfig([
 ])
 ```
 
-### neostandardと併用する
+### 他の設定と併用する
 
-Standard系の書式とルールを使うには、`npm i -D neostandard` でインストールし、`recommended()` の後に適用します。重複する設定では `neostandard` が優先されます。
+他の共有設定は、`recommended()` が返す設定と同じ Flat Config の配列に追加できます。設定が競合する場合は、後に置いた方が優先されます。
+
+#### neostandard
+
+Standard系の書式とルールを使うには、`npm i -D neostandard` でインストールし、`recommended()` の後に適用します。
 
 neostandard 0.14.1では構文バージョンがES2022になります。新しい構文や CommonJS の `.cjs` を使う場合は、必要な `languageOptions` を最後に指定してください。
 
