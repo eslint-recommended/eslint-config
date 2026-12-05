@@ -94,17 +94,7 @@ npm run lint
 
 ## ⚙️ Options and customization
 
-Pass options to `recommended()` to configure which files and syntax to lint.
-
-### `jsx`
-
-Enables linting for `.jsx` files.
-
-| Type | Default |
-| --- | --- |
-| `boolean` | `true` |
-
-See the [JSX configuration example](example/jsx/eslint.config.js).
+`recommended()` includes `.jsx` files by default. Use the options below to add file patterns.
 
 ### `filesJs`
 

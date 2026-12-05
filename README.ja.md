@@ -94,17 +94,7 @@ npm run lint
 
 ## ⚙️ オプションとカスタマイズ
 
-`recommended()` のオプションで、lintの対象となるファイルと構文を指定できます。
-
-### `jsx`
-
-`.jsx` ファイルをlintの対象にします。
-
-| 型 | 既定値 |
-| --- | --- |
-| `boolean` | `true` |
-
-[JSXの設定例](example/jsx/eslint.config.js)を参照してください。
+`recommended()` は既定で `.jsx` をlintの対象にします。以下のオプションで対象ファイルのパターンを追加できます。
 
 ### `filesJs`
 
