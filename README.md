@@ -148,9 +148,7 @@ export default defineConfig([
 ])
 ```
 
-### Combine with other configs
-
-#### neostandard
+### Combine with neostandard
 
 Run `npm i -D neostandard` to add Standard-style rules, then apply neostandard before this preset. This order preserves the preset's JavaScript syntax version and CommonJS settings.
 
@@ -164,45 +162,6 @@ export default [
 ]
 ```
 
-#### Unicorn
-
-Run `npm i -D eslint-plugin-unicorn` and apply its recommended config to the files you want to lint. Disable the asterisk-prefix rule to avoid conflicting with JSDoc formatting.
-
-```javascript
-import { recommended } from '@eslint-recommended/eslint-config'
-import { defineConfig } from 'eslint/config'
-import unicorn from 'eslint-plugin-unicorn'
-
-export default defineConfig([
-  ...recommended(),
-  {
-    files: ['**/*.{js,mjs,cjs,jsx}'],
-    extends: [unicorn.configs.recommended],
-    rules: {
-      'unicorn/no-asterisk-prefix-in-documentation-comments': 'off'
-    }
-  }
-])
-```
-
-#### SonarJS
-
-Run `npm i -D eslint-plugin-sonarjs` and apply its recommended config to files where you want additional checks for potential bugs and code complexity.
-
-```javascript
-import { recommended } from '@eslint-recommended/eslint-config'
-import { defineConfig } from 'eslint/config'
-import sonarjs from 'eslint-plugin-sonarjs'
-
-export default defineConfig([
-  ...recommended(),
-  {
-    files: ['**/*.{js,mjs,cjs,jsx}'],
-    extends: [sonarjs.configs.recommended]
-  }
-])
-```
-
 ## 📂 Examples
 
 - [JavaScript](example/js/)
@@ -210,6 +169,7 @@ export default defineConfig([
 - [JavaScript in HTML](example/html/)
 - [JavaScript code blocks in Markdown](example/markdown/js/)
 - [Vue with JavaScript](example/vue/js/)
+- [neostandard](example/neostandard/)
 
 Install the repository's development dependencies and run an example from the repository root.
 
@@ -220,6 +180,7 @@ npx eslint example/jsx
 npx eslint example/html
 npx eslint example/markdown/js
 npx eslint example/vue/js
+npx eslint example/neostandard
 ```
 
 ## 🧩 Included configs and plugins
