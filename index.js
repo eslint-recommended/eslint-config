@@ -39,8 +39,7 @@ export function recommended ({ filesJs = [], jsx = true } = {}) {
     {
       name: '@eslint-recommended/eslint-config/commonjs',
       files: ['**/*.cjs'],
-      languageOptions: { sourceType: 'commonjs' },
-      rules: { 'unicorn/prefer-module': 'off' }
+      languageOptions: { sourceType: 'commonjs' }
     }
   ])
 }
