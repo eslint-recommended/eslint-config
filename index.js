@@ -5,7 +5,7 @@ import js from '@eslint/js'
 import { defineConfig } from 'eslint/config'
 import jsdoc from 'eslint-plugin-jsdoc'
 import sonarjs from 'eslint-plugin-sonarjs'
-import { neostandard } from 'neostandard'
+import globals from 'globals'
 
 /**
  * @param {object} [options] - Options for file matching and JSX support.
@@ -22,18 +22,24 @@ export function recommended ({ filesJs = [], jsx = true } = {}) {
       files: jsFiles,
       extends: [
         js.configs.recommended,
-        ...neostandard({ files: filesJs, noJsx: !jsx }),
         comments.recommended,
         sonarjs.configs.recommended
       ],
-      // Override neostandard's ES2022 setting to allow the latest syntax ESLint supports.
-      languageOptions: { ecmaVersion: 'latest' }
+      languageOptions: {
+        ecmaVersion: 'latest',
+        globals: { ...globals.node, document: 'readonly', navigator: 'readonly', window: 'readonly' }
+      }
     },
     {
       name: '@eslint-recommended/eslint-config/jsdoc',
       files: jsFiles,
       extends: [jsdoc.configs['flat/recommended']]
     },
+    ...(jsx ? [{
+      name: '@eslint-recommended/eslint-config/jsx',
+      files: ['**/*.jsx'],
+      languageOptions: { parserOptions: { ecmaFeatures: { jsx: true } } }
+    }] : []),
     {
       name: '@eslint-recommended/eslint-config/commonjs',
       files: ['**/*.cjs'],

@@ -11,7 +11,7 @@ JavaScript向けの推奨 ESLint Flat Config
 ## ✨ コンセプト
 
 - ESLint公式の[推奨ルール](https://eslint.org/docs/latest/use/configure/configuration-files#use-predefined-configurations)でJavaScriptのよくあるミスを検出します。
-- [neostandard](https://github.com/neostandard/neostandard) でJavaScriptのコードスタイルを統一します。
+- セミコロンやクォートなどの書式は、プロジェクトの設定に委ねます。
 - 各プラグインの推奨設定を使って、コード品質とドキュメントコメントを検査します。
 - 共有プリセットには、ライブラリやフレームワークを問わず使える汎用プラグインだけを含めます。
 - ESLintが対応する最新のJavaScript構文を使えます。
@@ -150,6 +150,43 @@ export default defineConfig([
 ])
 ```
 
+### 他の設定と併用する
+
+#### neostandard
+
+Standard系の書式とルールを使うには、`npm i -D neostandard` でインストールし、この共有設定より先に適用します。この順序で、共有設定のJavaScript構文バージョンとCommonJSの設定を維持できます。
+
+```javascript
+import { recommended } from '@eslint-recommended/eslint-config'
+import { neostandard } from 'neostandard'
+
+export default [
+  ...neostandard(),
+  ...recommended()
+]
+```
+
+#### Unicorn
+
+`npm i -D eslint-plugin-unicorn` でインストールし、対象ファイルに推奨設定を追加します。JSDocの整形と競合するアスタリスクのルールを無効にします。
+
+```javascript
+import { recommended } from '@eslint-recommended/eslint-config'
+import { defineConfig } from 'eslint/config'
+import unicorn from 'eslint-plugin-unicorn'
+
+export default defineConfig([
+  ...recommended(),
+  {
+    files: ['**/*.{js,mjs,cjs,jsx}'],
+    extends: [unicorn.configs.recommended],
+    rules: {
+      'unicorn/no-asterisk-prefix-in-documentation-comments': 'off'
+    }
+  }
+])
+```
+
 ## 📂 サンプル
 
 - [JavaScript](example/js/)
@@ -172,7 +209,6 @@ npx eslint example/vue/js
 ## 🧩 使用している設定とプラグイン
 
 - [@eslint/js](https://github.com/eslint/eslint/tree/main/packages/js) — ESLint公式のJavaScript向け推奨ルール
-- [neostandard](https://github.com/neostandard/neostandard) — 基本ルールとコードスタイル
 - [@eslint-community/eslint-plugin-eslint-comments](https://github.com/eslint-community/eslint-plugin-eslint-comments) — ESLintの設定ディレクティブを含むコメントの検査
 - [eslint-plugin-jsdoc](https://github.com/gajus/eslint-plugin-jsdoc) — JavaScriptのJSDoc検査
 - [eslint-plugin-sonarjs](https://github.com/SonarSource/SonarJS) — 潜在的なバグとコードの複雑さの検査

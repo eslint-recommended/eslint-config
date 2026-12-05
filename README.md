@@ -11,7 +11,7 @@ Recommended ESLint Flat Config for JavaScript
 ## ✨ Concept
 
 - Uses ESLint's [recommended rules](https://eslint.org/docs/latest/use/configure/configuration-files#use-predefined-configurations) to catch common JavaScript errors.
-- Uses [neostandard](https://github.com/neostandard/neostandard) for consistent JavaScript style.
+- Leaves formatting choices such as semicolons and quotes to each project.
 - Applies each plugin's recommended settings for code quality and documentation comments.
 - Includes only general-purpose plugins in the shared preset.
 - Supports the latest JavaScript syntax available in ESLint.
@@ -150,6 +150,43 @@ export default defineConfig([
 ])
 ```
 
+### Combine with other configs
+
+#### neostandard
+
+Run `npm i -D neostandard` to add Standard-style rules, then apply neostandard before this preset. This order preserves the preset's JavaScript syntax version and CommonJS settings.
+
+```javascript
+import { recommended } from '@eslint-recommended/eslint-config'
+import { neostandard } from 'neostandard'
+
+export default [
+  ...neostandard(),
+  ...recommended()
+]
+```
+
+#### Unicorn
+
+Run `npm i -D eslint-plugin-unicorn` and apply its recommended config to the files you want to lint. Disable the asterisk-prefix rule to avoid conflicting with JSDoc formatting.
+
+```javascript
+import { recommended } from '@eslint-recommended/eslint-config'
+import { defineConfig } from 'eslint/config'
+import unicorn from 'eslint-plugin-unicorn'
+
+export default defineConfig([
+  ...recommended(),
+  {
+    files: ['**/*.{js,mjs,cjs,jsx}'],
+    extends: [unicorn.configs.recommended],
+    rules: {
+      'unicorn/no-asterisk-prefix-in-documentation-comments': 'off'
+    }
+  }
+])
+```
+
 ## 📂 Examples
 
 - [JavaScript](example/js/)
@@ -172,7 +209,6 @@ npx eslint example/vue/js
 ## 🧩 Included configs and plugins
 
 - [@eslint/js](https://github.com/eslint/eslint/tree/main/packages/js) — ESLint's recommended rules for JavaScript.
-- [neostandard](https://github.com/neostandard/neostandard) — Base rules and code style.
 - [@eslint-community/eslint-plugin-eslint-comments](https://github.com/eslint-community/eslint-plugin-eslint-comments) — ESLint directive comment checks.
 - [eslint-plugin-jsdoc](https://github.com/gajus/eslint-plugin-jsdoc) — JSDoc checks for JavaScript.
 - [eslint-plugin-sonarjs](https://github.com/SonarSource/SonarJS) — Checks for potential bugs and code complexity.
