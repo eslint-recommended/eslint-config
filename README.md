@@ -94,10 +94,6 @@ Run the script from your project root.
 npm run lint
 ```
 
-## 🔄 Migrating to Flat Config
-
-When upgrading from the legacy preset, switch to the Flat Config setup above. This release removes the Unicorn rules included in the previous preset because the recommended Unicorn and JSDoc presets apply conflicting fixes to documentation comments.
-
 ## ⚙️ Options and customization
 
 Pass options to `recommended()` to configure which files and syntax to lint.
