@@ -173,6 +173,10 @@ npx eslint example/vue/js
 - [eslint-plugin-sonarjs](https://github.com/SonarSource/SonarJS) — Checks for potential bugs and code complexity.
 - [eslint-plugin-unicorn](https://github.com/sindresorhus/eslint-plugin-unicorn) — Additional best-practice rules.
 
+## 🧑‍💻 Development
+
+See the [Contributing Guide](CONTRIBUTING.md) for environment setup, checks, and documentation updates.
+
 ## 🏷️ Badge
 
 Use this badge to show that your project uses ESLint Recommended.
