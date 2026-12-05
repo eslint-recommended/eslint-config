@@ -152,7 +152,7 @@ Add other shared configs to the same Flat Config array as `recommended()`. Later
 
 #### neostandard
 
-Run `npm i -D neostandard` to add Standard-style rules, then apply neostandard after `recommended()`.
+To use neostandard, run `npm i -D neostandard` and apply it after `recommended()`.
 
 ```javascript
 import { recommended } from '@eslint-recommended/eslint-config'

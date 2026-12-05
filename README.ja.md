@@ -152,7 +152,7 @@ export default defineConfig([
 
 #### neostandard
 
-Standard系の書式とルールを使うには、`npm i -D neostandard` でインストールし、`recommended()` の後に適用します。
+neostandardを使うには、`npm i -D neostandard` でインストールし、`recommended()` の後に適用します。
 
 ```javascript
 import { recommended } from '@eslint-recommended/eslint-config'
