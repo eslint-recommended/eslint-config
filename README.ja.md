@@ -76,6 +76,8 @@ npx eslint .
 
 既定で `.js`、`.mjs`、`.cjs`、`.jsx` がlintの対象になります。
 
+`console` や `process` など実行環境固有のグローバル変数を使う場合は、ESLintの [`languageOptions.globals`](https://eslint.org/docs/latest/use/configure/language-options#predefined-global-variables) で指定してください。
+
 npmスクリプトとしてESLintを実行する場合は、`package.json` の `scripts` に `lint` を追加します。
 
 ```json
@@ -141,10 +143,6 @@ export default defineConfig([
   }
 ])
 ```
-
-### 実行環境のグローバル変数を設定する
-
-`process` や `window` など実行環境固有のグローバル変数を使う場合は、対象ファイルに `languageOptions.globals` を設定します。[ESLintの定義済みグローバル変数のガイド](https://eslint.org/docs/latest/use/configure/language-options#predefined-global-variables)を参照してください。
 
 ### 他の設定と併用する
 
