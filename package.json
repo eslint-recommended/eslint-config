@@ -3,6 +3,7 @@
   "version": "29.0.0",
   "description": "Recommended ESLint Flat Config for JavaScript",
   "scripts": {
+    "lint:secrets": "bash -o pipefail -c 'git ls-files -z --cached --deduplicate | xargs -0 secretlint --no-glob --no-gitignore --'",
     "lint": "eslint .",
     "prepublishOnly": "npm run lint"
   },
@@ -29,6 +30,7 @@
     "eslint-plugin-html": "8.2.1",
     "eslint-plugin-vue": "10.12.1",
     "neostandard": "0.14.1",
+    "secretlint": "14.1.0",
     "vue-eslint-parser": "10.4.2"
   },
   "repository": {
