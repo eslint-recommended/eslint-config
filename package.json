@@ -3,7 +3,7 @@
   "version": "29.0.0",
   "description": "Recommended ESLint Flat Config for JavaScript",
   "scripts": {
-    "lint:secrets": "bash -o pipefail -c 'git ls-files -z --cached --deduplicate | xargs -0 secretlint --no-glob --no-gitignore --'",
+    "lint:secrets": "secretlint \"**/*\"",
     "lint": "eslint .",
     "prepublishOnly": "npm run lint"
   },
