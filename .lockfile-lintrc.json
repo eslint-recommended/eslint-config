@@ -1,0 +1,11 @@
+{
+  "path": "package-lock.json",
+  "type": "npm",
+  "allowedHosts": [
+    "npm"
+  ],
+  "validateHttps": true,
+  "emptyHostname": false,
+  "validateIntegrityStrict": true,
+  "validatePackageNames": true
+}
