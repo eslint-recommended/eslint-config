@@ -1,0 +1,8 @@
+{
+  "extends": ["@tsconfig/bases/node22", "@tsconfig/bases/strictest"],
+  "compilerOptions": {
+    "noEmit": true,
+    "skipLibCheck": false
+  },
+  "files": ["index.d.ts"]
+}

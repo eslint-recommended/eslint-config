@@ -6,7 +6,8 @@
     "lint:lockfile": "lockfile-lint",
     "lint:secrets": "secretlint \"**/*\"",
     "lint": "eslint .",
-    "prepublishOnly": "npm run lint"
+    "prepublishOnly": "npm run lint",
+    "typecheck": "tsc"
   },
   "files": [
     "index.js",
@@ -27,12 +28,15 @@
   },
   "devDependencies": {
     "@eslint/markdown": "9.0.0",
+    "@tsconfig/bases": "1.0.30",
+    "@types/node": "22.20.7",
     "eslint": "10.16.0",
     "eslint-plugin-html": "8.2.1",
     "eslint-plugin-vue": "10.12.1",
     "lockfile-lint": "5.1.1",
     "neostandard": "0.14.1",
     "secretlint": "14.1.0",
+    "typescript": "6.0.3",
     "vue-eslint-parser": "10.4.2"
   },
   "repository": {
