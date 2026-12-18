@@ -36,7 +36,7 @@
     "lockfile-lint": "5.1.1",
     "neostandard": "0.14.2",
     "secretlint": "14.1.0",
-    "typescript": "6.0.3",
+    "typescript": "7.0.2",
     "vue-eslint-parser": "10.5.1"
   },
   "repository": {
