@@ -9,8 +9,12 @@
 ```sh
 nvm install
 nvm use
+corepack enable npm
+corepack install
 npm ci
 ```
+
+ローカルではCorepackを使い、`package.json` の `packageManager` に固定したバージョンのnpmを実行します。CIでは[setup-npm](https://github.com/munierujp/setup-npm)で同じバージョンをインストールします。
 
 このリポジトリの `.npmrc` では、ライフサイクルスクリプトを無効にし、依存パッケージのバージョンを固定して保存します。`min-release-age` に対応したnpmでは、公開から7日以上経ったバージョンが依存解決の対象になります。
 

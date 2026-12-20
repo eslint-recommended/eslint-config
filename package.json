@@ -15,6 +15,7 @@
   ],
   "main": "index.js",
   "types": "index.d.ts",
+  "packageManager": "npm@11.21.3",
   "engines": {
     "node": "^22.22.2 || >=24.15.0"
   },

@@ -9,8 +9,12 @@ Use the Node.js version in `.nvmrc`. With [nvm](https://github.com/nvm-sh/nvm), 
 ```sh
 nvm install
 nvm use
+corepack enable npm
+corepack install
 npm ci
 ```
+
+Use Corepack locally to run the npm version pinned in the `packageManager` field of `package.json`. CI installs the same version with [setup-npm](https://github.com/munierujp/setup-npm).
 
 The repository's `.npmrc` disables lifecycle scripts, saves dependency versions exactly, and sets a seven-day minimum release age in npm versions that support `min-release-age`.
 
