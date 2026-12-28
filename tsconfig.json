@@ -1,5 +1,5 @@
 {
-  "extends": ["@tsconfig/bases/node22", "@tsconfig/bases/strictest"],
+  "extends": ["@tsconfig/bases/node26", "@tsconfig/bases/strictest"],
   "compilerOptions": {
     "noEmit": true,
     "skipLibCheck": false
