@@ -15,7 +15,19 @@
   ],
   "main": "index.js",
   "types": "index.d.ts",
-  "packageManager": "npm@11.21.3",
+  "packageManager": "npm@12.2.3",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^22.22.2 || ^24.15.0 || 26.x",
+      "onFail": "error"
+    },
+    "packageManager": {
+      "name": "npm",
+      "version": ">=12.2.3 <13",
+      "onFail": "error"
+    }
+  },
   "engines": {
     "node": "^22.22.2 || >=24.15.0"
   },
