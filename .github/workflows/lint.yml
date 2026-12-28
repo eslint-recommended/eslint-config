@@ -12,6 +12,7 @@ jobs:
     - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
       with:
         node-version: ${{ matrix.node-version }}
+        package-manager-cache: false
     - uses: munierujp/setup-npm@34eaacbf7927ad6ae5872472ad1eb03d4f8f51a5 # v3.0.0
     - run: npm ci
     - run: npm run lint

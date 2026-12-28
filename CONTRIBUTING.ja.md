@@ -9,6 +9,7 @@
 ```sh
 nvm install
 nvm use
+npm install --global corepack@0.37.0 --ignore-scripts
 corepack enable npm
 corepack install
 npm ci
@@ -16,7 +17,7 @@ npm ci
 
 ローカルではCorepackを使い、`package.json` の `packageManager` に固定したバージョンのnpmを実行します。CIでは[setup-npm](https://github.com/munierujp/setup-npm)で同じバージョンをインストールします。
 
-このリポジトリの `.npmrc` では、ライフサイクルスクリプトを無効にし、依存パッケージのバージョンを固定して保存します。`min-release-age` に対応したnpmでは、公開から7日以上経ったバージョンが依存解決の対象になります。
+依存パッケージのインストールスクリプトは承認制です。`npm install-scripts ls` で未審査のスクリプトを確認します。公開後の待機期間は1日で、依存バージョンは完全一致で保存します。
 
 ## ✅ 検証
 
