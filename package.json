@@ -40,7 +40,7 @@
     "eslint": "^10.4.0"
   },
   "devDependencies": {
-    "@eslint/markdown": "9.0.0",
+    "@eslint/markdown": "9.1.0",
     "@tsconfig/bases": "1.0.31",
     "@types/node": "26.6.12",
     "eslint": "10.17.0",
