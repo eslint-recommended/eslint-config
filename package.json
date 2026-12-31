@@ -45,7 +45,7 @@
     "@types/node": "26.6.12",
     "eslint": "10.17.0",
     "eslint-plugin-html": "8.2.1",
-    "eslint-plugin-vue": "10.13.0",
+    "eslint-plugin-vue": "10.14.0",
     "lockfile-lint": "5.1.2",
     "neostandard": "0.14.2",
     "secretlint": "15.4.0",
